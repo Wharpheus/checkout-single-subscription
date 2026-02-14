@@ -11,8 +11,8 @@
   "license": "ISC",
   "dependencies": {
     "dotenv": "^16.4.5",
-    "express": "^5.0.0",
-    "body-parser": "^1.20.2",
+    "express": "^5.2.1",
+    "body-parser": "^1.20.4",
     "stripe": "^17.0.0"
   }
 }
